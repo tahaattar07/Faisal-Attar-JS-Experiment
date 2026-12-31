@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+
+        /* Blink Effect */
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        h2 {
+            text-align: center;
+            color: blue;
+            animation: blink 1s infinite;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid black;
+            transition: 0.3s;
+        }
+
+        th {
+            background-color: skyblue;
+        }
+
+        tr:nth-child(even) {
+            background-color: lightgray;
+        }
+
+        /* Hover Effect */
+        tr:hover {
+            background-color: lightgreen;
+            cursor: pointer;
+        }
+
+        /* Pop Effect */
+        td:hover {
+            transform: scale(1.1);
+            background-color: orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Information</h2>
+
+    <table>
+        <tr>
+            <th>Sr No.</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Mobile Number</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Rahul</td>
+            <td>Mumbai</td>
+            <td>9876543210</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Priya</td>
+            <td>Pune</td>
+            <td>9876543211</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Amit</td>
+            <td>Nashik</td>
+            <td>9876543212</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Neha</td>
+            <td>Nagpur</td>
+            <td>9876543213</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Rohan</td>
+            <td>Thane</td>
+            <td>9876543214</td>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+}
+
+h2 {
+    text-align: center;
+    color: blue;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid black;
+}
+
+th {
+    background-color: skyblue;
+}
+
+tr:nth-child(even) {
+    background-color: lightgray;
+}
